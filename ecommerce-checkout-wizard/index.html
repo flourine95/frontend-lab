@@ -3,610 +3,957 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta content="IE=edge" http-equiv="X-UA-Compatible">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <link crossorigin="anonymous" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
-          integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" rel="stylesheet"/>
-    <link href="https://fonts.gstatic.com" rel="preconnect">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+        integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous" />
+    <link rel="preconnect" href="https://fonts.gstatic.com">
     <link
-            href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,300;0,500;1,100;1,200;1,300&display=swap"
-            rel="stylesheet">
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,300;0,500;1,100;1,200;1,300&display=swap"
+        rel="stylesheet">
     <title>Document</title>
-    <link href="style.css" rel="stylesheet">
 </head>
 
 <body>
-<div class="main">
-    <div class="row">
-        <input class="check-sidebar" hidden id="check-sidebar" name="" type="checkbox">
-        <input class="check-notification" hidden id="check-notification" name="" type="checkbox">
-        <div class="sidebar">
-            <div class="sidebar__main">
-                <div class="sidebar__logo">
-                    <div class="sidebar__logo-mobile">
-                        <div class="sidebar__logo-image">
-                            <img alt="Logo" class="sidebar__logo-image-v" src="./image/logo.jpg">
-                            <div class="sidebar__logo-title">OneTech</div>
-                        </div>
-                        <div class="sidebar__logo-close">
-                            <label for="check-sidebar"> <i aria-hidden="true" class="far fa-times-circle"></i><span
-                                    class="sr-only">Close sidebar</span></label>
-                        </div>
-                    </div>
-                </div>
-                <div class="sidebar__dashboard">
-                    <div class="sidebar__dashboard-icon">
-                        <i aria-hidden="true" class="fas fa-home"></i>
-                    </div>
-                    <div class="sidebar__dashboard-title">
-                        Dashboard
-                    </div>
-                </div>
-                <div class="sidebar__analyst">
-                    <div class="sidebar__analyst-icon">
-                        <i aria-hidden="true" class="fas fa-adjust"></i>
-                    </div>
-                    <div class="sidebar__analyst-title">
-                        Analyst
-                    </div>
-                </div>
-                <div class="sidebar__ecommerce">
-                    <div class="sidebar__ecommerce-title">
-                        eCommerce
-                    </div>
-                    <div class="sidebar__ecommerce-icon">
-                        <i aria-hidden="true" class="fas fa-adjust"></i>
-                    </div>
-                </div>
-                <div class="sidebar__title">ADD</div>
-                <div class="sidebar__ui-down">
-                    <div class="sidebar__ui-title">
-                        <i aria-hidden="true" class="far fa-envelope"></i> <span>Email</span>
-                    </div>
-                </div>
-                <div class="sidebar__ui-down">
-                    <div class="sidebar__ui-title">
-                        <i aria-hidden="true" class="far fa-comment-alt"></i> <span>Chat</span>
-                    </div>
-                </div>
-                <div class="sidebar__ui-down">
-                    <div class="sidebar__ui-title">
-                        <i aria-hidden="true" class="far fa-check-square"></i> <span>Todo</span>
-                    </div>
-                </div>
-                <div class="sidebar__ui-down">
-                    <div class="sidebar__ui-title">
-                        <i aria-hidden="true" class="far fa-calendar-alt"></i> <span>Calendar</span>
-                    </div>
-                </div>
-                <div class="sidebar__title">UI</div>
-                <input aria-controls="sidebar_children" aria-expanded="false" class="sidebar__grid-check" hidden id="sidebar__grid-check"
-                       name="" type="checkbox">
-                <!-- grid toggle -->
-                <label class="sidebar__ui-grid" for="sidebar__grid-check">
-                    <span class="sidebar__ui-title">
-                        <i aria-hidden="true" class="fas fa-border-all"></i> <span>Grid</span>
-                    </span>
-                    <span class="sidebar__ui-icon">&gt;</span>
-                    <span class="sidebar__ui-icon-down">v</span>
-                </label>
-                <ul class="sidebar_children" id="sidebar_children">
-                    <li>
-                        <div class="sidebar__ui-grid">
-                            <div class="sidebar__ui-title">
-                                <i aria-hidden="true" class="far fa-smile-wink"></i> <span>Grid 1</span>
+    <div class="main">
+        <div class="row">
+            <input type="checkbox" hidden class="check-sidebar" name="" id="check-sidebar">
+            <input type="checkbox" hidden class="check-notification" name="" id="check-notification">
+            <div class="sidebar">
+                <div class="sidebar__main">
+                    <div class="sidebar__logo">
+                        <div class="sidebar__logo-mobile">
+                            <div class="sidebar__logo-image">
+                                <img class="sidebar__logo-image-v" src="./image/logo.jpg" alt="">
+                                <div class="sidebar__logo-title">OneTech</div>
                             </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="sidebar__ui-grid">
-                            <div class="sidebar__ui-title">
-                                <i aria-hidden="true" class="far fa-smile-wink"></i> <span>Grid 2</span>
-                            </div>
-                        </div>
-                    </li>
-                    <li>
-                        <div class="sidebar__ui-grid">
-                            <div class="sidebar__ui-title">
-                                <i aria-hidden="true" class="far fa-smile-wink"></i> <span>Grid 3</span>
-                            </div>
-                        </div>
-                    </li>
-                </ul>
-                <!-- end grid -->
-                <div class="sidebar__ui-down">
-                    <div class="sidebar__ui-title">
-                        <i aria-hidden="true" class="fas fa-tint"></i> <span>Color</span>
-                    </div>
-                </div>
-                <div class="sidebar__ui-down">
-                    <div class="sidebar__ui-title">
-                        <i aria-hidden="true" class="far fa-credit-card"></i> <span>Cart</span>
-                    </div>
-                    <div class="sidebar__ui-icon">
-                        &gt;
-                    </div>
-                </div>
-                <div class="sidebar__ui-down">
-                    <div class="sidebar__ui-title">
-                        <i aria-hidden="true" class="fas fa-table"></i> <span>Table</span>
-                    </div>
-                </div>
-                <div class="sidebar__ui-down">
-                    <div class="sidebar__ui-title">
-                        <i aria-hidden="true" class="fas fa-igloo"></i> <span>Component</span>
-                    </div>
-                    <div class="sidebar__ui-icon">
-                        &gt;
-                    </div>
-                </div>
-                <div class="sidebar__title">FORM</div>
-                <div class="sidebar__ui-down">
-                    <div class="sidebar__ui-title">
-                        <i aria-hidden="true" class="fas fa-mail-bulk"></i> <span>Form Elements</span>
-                    </div>
-                    <div class="sidebar__ui-icon">
-                        &gt;
-                    </div>
-                </div>
-                <div class="sidebar__ui-down">
-                    <div class="sidebar__ui-title">
-                        <i aria-hidden="true" class="far fa-square"></i> <span>Form Layouts</span>
-                    </div>
-                </div>
-                <div class="sidebar__ui-down">
-                    <div class="sidebar__ui-title">
-                        <i aria-hidden="true" class="far fa-file"></i> <span>Form Wizard</span>
-                    </div>
-                </div>
-                <div class="sidebar__ui-down">
-                    <div class="sidebar__ui-title">
-                        <i aria-hidden="true" class="far fa-check-circle"></i> <span>Validation</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="notification">
-            <div class="notification__new">
-                <div class="notification__new-count">
-                    5 New
-                </div>
-                <div class="notification__new-app">
-                    App Notifications
-                </div>
-            </div>
-            <div class="notification__new__info">
-                <a class="notification__new__info-title" href="#">
-                    <i aria-hidden="true" class="far fa-comment-alt"></i>
-                    <div class="notification__new__info-name">
-                        New message
-                        <div class="notification__new__info-description">Are your going meet tonight</div>
-                    </div>
-                </a>
-                <div class="notification__new__info-time">
-                    10 sec ago
-                </div>
-            </div>
-            <hr>
-            <div class="notification__new__info">
-                <a class="notification__new__info-title-error" href="#">
-                    <i aria-hidden="true" class="fas fa-exclamation-circle"></i>
-                    <div class="notification__new__info-name">
-                        Error
-                        <div class="notification__new__info-description">Are your going meet tonight</div>
-                    </div>
-                </a>
-                <div class="notification__new__info-time">
-                    10 sec ago
-                </div>
-            </div>
-            <hr>
-            <div class="notification__new__info">
-                <a class="notification__new__info-title" href="#">
-                    <i aria-hidden="true" class="far fa-comment-alt"></i>
-                    <div class="notification__new__info-name">
-                        New message
-                        <div class="notification__new__info-description">Are your going meet tonight</div>
-                    </div>
-                </a>
-                <div class="notification__new__info-time">
-                    10 sec ago
-                </div>
-            </div>
-            <hr>
-            <div class="notification__new__info">
-                <a class="notification__new__info-title-mail" href="#">
-                    <i aria-hidden="true" class="far fa-envelope"></i>
-                    <div class="notification__new__info-name">
-                        New mail
-                        <div class="notification__new__info-description">Are your going meet tonight</div>
-                    </div>
-                </a>
-                <div class="notification__new__info-time">
-                    10 sec ago
-                </div>
-            </div>
-        </div>
-        <div class="content">
-            <div class="container">
-                <div class="content__sidebar-top">
-                    <div class="content__sidebar-left">
-                        <div class="content__sidebar-left-list">
-                            <i aria-hidden="true" class="far fa-check-square"></i>
-                            <i aria-hidden="true" class="far fa-comment-alt"></i>
-                            <i aria-hidden="true" class="far fa-envelope"></i>
-                            <i aria-hidden="true" class="far fa-calendar-alt"></i>
-                            <i aria-hidden="true" class="far fa-star"></i>
-                        </div>
-                        <label aria-label="Open sidebar" for="check-sidebar"><i aria-hidden="true"
-                                                                                class="fas fa-bars"></i></label>
-                    </div>
-                    <div class="content__sidebar-right">
-                        <div class="content__sidebar-english">
-                            English
-                        </div>
-                        <img alt="Flag" class="flag" src="./image/flag.png">
-                        <a class="notification_bell" href="#">
-                            <label for="check-notification"> <i aria-hidden="true" class="far fa-bell"></i></label>
-                            <span class="notification_bell-number">6</span>
-                        </a>
-                        <a class="notification_cart" href="#">
-                            <i aria-hidden="true" class="fas fa-shopping-cart"></i>
-                            <span class="notification_cart-number">5</span>
-                        </a>
-                        <i aria-hidden="true" class="fas fa-search"></i>
-                        <!-- move checkbox before label and dropdown outside label for valid markup -->
-                        <input class="check-user" hidden id="check-user" name="" type="checkbox">
-                        <label class="content__sidebar-user" for="check-user">
-                            <span class="content__sidebar-user-name">
-                                John
-                                <span class="content__sidebar-user-gender">men</span>
-                            </span>
-                            <img alt="User avatar" class="content__sidebar-user-image"
-                                 src="image/user-avatar.jpg">
-                        </label>
-                        <div class="user">
-                            <div class="user_information">
-                                <div class="user_information-list">
-                                    <i aria-hidden="true" class="far fa-user"></i> <span>Profile</span>
-                                </div>
-                                <div class="user_information-list">
-                                    <i aria-hidden="true" class="far fa-envelope"></i> <span>Inbox</span>
-                                </div>
-                                <div class="user_information-list">
-                                    <i aria-hidden="true" class="far fa-check-square"></i> <span>Tasks</span>
-                                </div>
-                                <div class="user_information-list">
-                                    <i aria-hidden="true" class="far fa-comment-alt"></i> <span>Chat</span>
-                                </div>
-                                <div class="user_information-list">
-                                    <i aria-hidden="true" class="far fa-heart"></i> <span>Wish List</span>
-                                </div>
-                                <hr>
-                                <div class="user_information-list">
-                                    <i aria-hidden="true" class="fas fa-sign-out-alt"></i> <span>Logout</span>
-                                </div>
+                            <div class="sidebar__logo-close">
+                                <label for="check-sidebar"> <i class="far fa-times-circle"></i></label>
                             </div>
                         </div>
                     </div>
-                </div>
-                <div class="content__shop">Shop</div>
-                <div class="content__category">
-                    <i aria-hidden="true" class="fas fa-bars"></i>
-                    <div class="content_featured">
-                        Featured
-                        <div class="content_featured-down">v</div>
+                    <div class="sidebar__dashboard">
+                        <div class="sidebar__dashboard-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="sidebar__dashboard-title">
+                            Dashboard
+                        </div>
                     </div>
-                    <i aria-hidden="true" class="fas fa-th"></i>
-                </div>
-                <div class="content_search">
-                    <input aria-label="Search" class="content_search-input" placeholder="Search here" type="text">
-                    <i aria-hidden="true" class="fas fa-search"></i>
-                </div>
-                <div class="content__checkout">
-                    <div class="content__checkout__left">
-                        <div class="content__checkout-title">
-                            Checkout
+                    <div class="sidebar__analyst">
+                        <div class="sidebar__analyst-icon">
+                            <i class="fas fa-adjust"></i>
                         </div>
-                        <i aria-hidden="true" class="fas fa-home"></i>
-                        <div class="content__checkout-step">
-                            &gt;&gt;
+                        <div class="sidebar__analyst-title">
+                            Analyst
                         </div>
-                        <div class="content__checkout-ecommerce">
+                    </div>
+                    <div class="sidebar__ecommerce">
+                        <div class="sidebar__ecommerce-title">
                             eCommerce
                         </div>
-                        <div class="content__checkout-step">
-                            &gt;&gt;
-                        </div>
-                        <div class="content__checkout-checkout">
-                            Checkout
+                        <div class="sidebar__ecommerce-icon">
+                            <i class="fas fa-adjust"></i>
                         </div>
                     </div>
-                    <div class="content__setting">
-                        <i aria-hidden="true" class="fas fa-cog"></i>
+                    <div class="sidebar__title">ADD</div>
+                    <div class="sidebar__ui-down">
+                        <div class="sidebar__ui-title">
+                            <i class="far fa-envelope"> Email</i>
+                        </div>
                     </div>
-                </div>
-                <input class="content__process-check-2" hidden id="content__process-check-2" name="" type="checkbox">
-                <div class="content__process">
-                    <div class="content__process-one">
-                        <div class="content__process-number-one">1</div>
+                    <div class="sidebar__ui-down">
+                        <div class="sidebar__ui-title">
+                            <i class="far fa-comment-alt"> Chat</i>
+                        </div>
                     </div>
-                    <div class="content__process-step"></div>
-                    <label class="content__process-two" for="content__process-check-2">
-                        <span class="content__process-number-two">2</span>
+                    <div class="sidebar__ui-down">
+                        <div class="sidebar__ui-title">
+                            <i class="far fa-check-square"> Todo</i>
+                        </div>
+                    </div>
+                    <div class="sidebar__ui-down">
+                        <div class="sidebar__ui-title">
+                            <i class="far fa-calendar-alt"> Calendar</i>
+                        </div>
+                    </div>
+                    <div class="sidebar__title">UI</div>
+                    <input type="checkbox" name="" hidden class="sidebar__grid-check" id="sidebar__grid-ckeck">
+                    <!-- <div class="sidebar__grid"> -->
+                    <label for="sidebar__grid-ckeck" class="sidebar__ui-grid">
+                        <div class="sidebar__ui-title">
+                            <i class="fas fa-border-all"> Grid</i>
+                        </div>
+                        <div class="sidebar__ui-icon">
+                            >
+                        </div>
+                        <div class="sidebar__ui-icon-down">
+                            v
+                        </div>
                     </label>
-                    <div class="content__process-three">
-                        <div class="content__process-number-three">3</div>
+                    <ul class="sidebar_children">
+                        <li>
+                            <div class="sidebar__ui-grid">
+                                <div class="sidebar__ui-title">
+                                    <i class="far fa-smile-wink"> Grid 1</i>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="sidebar__ui-grid">
+                                <div class="sidebar__ui-title">
+                                    <i class="far fa-smile-wink"> Grid 2</i>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="sidebar__ui-grid">
+                                <div class="sidebar__ui-title">
+                                    <i class="far fa-smile-wink"> Grid 3</i>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                    <!-- </div> -->
+                    <div class="sidebar__ui-down">
+                        <div class="sidebar__ui-title">
+                            <i class="fas fa-tint"> Color</i>
+                        </div>
+                    </div>
+                    <div class="sidebar__ui-down">
+                        <div class="sidebar__ui-title">
+                            <i class="far fa-credit-card"> Cart</i>
+                        </div>
+                        <div class="sidebar__ui-icon">
+                            >
+                        </div>
+                    </div>
+                    <div class="sidebar__ui-down">
+                        <div class="sidebar__ui-title">
+                            <i class="fas fa-table"> Table</i>
+                        </div>
+                    </div>
+                    <div class="sidebar__ui-down">
+                        <div class="sidebar__ui-title">
+                            <i class="fas fa-igloo"> Component</i>
+                        </div>
+                        <div class="sidebar__ui-icon">
+                            >
+                        </div>
+                    </div>
+                    <div class="sidebar__title">FORM</div>
+                    <div class="sidebar__ui-down">
+                        <div class="sidebar__ui-title">
+                            <i class="fas fa-mail-bulk"> Form Elements</i>
+                        </div>
+                        <div class="sidebar__ui-icon">
+                            >
+                        </div>
+                    </div>
+                    <div class="sidebar__ui-down">
+                        <div class="sidebar__ui-title">
+                            <i class="far fa-square"> Form Layouts</i>
+                        </div>
+                    </div>
+                    <div class="sidebar__ui-down">
+                        <div class="sidebar__ui-title">
+                            <i class="far fa-file"> Form Wizard</i>
+                        </div>
+                    </div>
+                    <div class="sidebar__ui-down">
+                        <div class="sidebar__ui-title">
+                            <i class="far fa-check-circle"> Validation </i>
+                        </div>
                     </div>
                 </div>
-                <div class="content__txt">
-                    <h1>Hello</h1>
+            </div>
+            <div class="notification">
+                <div class="notification__new">
+                    <div class="notification__new-count">
+                        5 New
+                    </div>
+                    <div class="notification__new-app">
+                        App Notifications
+                    </div>
                 </div>
-                <div class="content__product">
-                    <div class="content__main__product">
-                        <div class="content__product-detail">
-                            <div class="content__product-image">
-                                <img alt="Product image" class="product-image"
-                                     src="image/apple-watch.jpg">
+                <div class="notification__new__info">
+                    <a href="" class="notification__new__info-title">
+                        <i class="far fa-comment-alt"></i>
+                        <div class="notification__new__info-name">
+                            New message
+                            <div class="notification__new__info-description">Are your going meet tonight </div>
+                        </div>
+                    </a>
+                    <div class="notification__new__info-time">
+                        10 sec ago
+                    </div>
+                </div>
+                <hr>
+                <div class="notification__new__info">
+                    <a href="" class="notification__new__info-title-error">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <div class="notification__new__info-name">
+                            Error
+                            <div class="notification__new__info-description">Are your going meet tonight </div>
+                        </div>
+                    </a>
+                    <div class="notification__new__info-time">
+                        10 sec ago
+                    </div>
+                </div>
+                <hr>
+                <div class="notification__new__info">
+                    <a href="" class="notification__new__info-title">
+                        <i class="far fa-comment-alt"></i>
+                        <div class="notification__new__info-name">
+                            New message
+                            <div class="notification__new__info-description">Are your going meet tonight </div>
+                        </div>
+                    </a>
+                    <div class="notification__new__info-time">
+                        10 sec ago
+                    </div>
+                </div>
+                <hr>
+                <div class="notification__new__info">
+                    <a href="" class="notification__new__info-title-mail">
+                        <i class="far fa-envelope"></i>
+                        <div class="notification__new__info-name">
+                            New mail
+                            <div class="notification__new__info-description">Are your going meet tonight </div>
+                        </div>
+                    </a>
+                    <div class="notification__new__info-time">
+                        10 sec ago
+                    </div>
+                </div>
+            </div>
+            <div class="content">
+                <div class="container">
+                    <div class="content__sidebar-top">
+                        <div class="content__sidebar-left">
+                            <div class="content__sidebar-left-list">
+                                <i class="far fa-check-square"></i>
+                                <i class="far fa-comment-alt"></i>
+                                <i class="far fa-envelope"></i>
+                                <i class="far fa-calendar-alt"></i>
+                                <i class="far fa-star"></i>
                             </div>
-                            <div class="content__product-description">
-                                <div class="product-name">Apple Watch Series 4 GPS</div>
-                                <div class="product-description">đẳng cấp từ tên gọi đến từng chi tiết...</div>
-                                <div class="product_info">
-                                    By <a class="product-by" href="#">Apple</a>
-                                    <div class="product-stock">
-                                        In stock
-                                    </div>
-                                    <div class="product-quantity">
-                                        Quantity
-                                    </div>
-                                    <div class="product-quantity-id">
-                                        <div class="product-quantity-decrease">-</div>
-                                        <div class="product-quantity-number">8</div>
-                                        <div class="product-quantity-increase">+</div>
-                                    </div>
-                                    <div class="product-date">
-                                        Delivery by, Sat Mar 23
-                                    </div>
-                                    <div class="product-discount">
-                                        17% Off 4 Offers Available
+                            <label for="check-sidebar"><i class="fas fa-bars"></i></label>
+                        </div>
+                        <div class="content__sidebar-right">
+                            <div class="content__sidebar-english">
+                                English
+                            </div>
+                            <img class="flag" src="./image/flag.png" alt="">
+                            <a href="" class="notification_bell">
+                                <label for="check-notification"> <i class="far fa-bell"></i></label>
+                                <span class="notification_bell-number">6</span>
+                            </a>
+                            <a href="" class="notification_cart">
+                                <i class="fas fa-shopping-cart"></i>
+                                <span class="notification_cart-number">5</span>
+                            </a>
+                            <i class="far fas fa-search"></i>
+                            <label for="check-user" class="content__sidebar-user">
+                                <input type="checkbox" hidden class="check-user" name="" id="check-user">
+                                <div class="content__sidebar-user-name">
+                                    John
+                                    <div class="content__sidebar-user-gender">
+                                        men
                                     </div>
                                 </div>
-                            </div>
-                            <div class="content__product-action">
-                                <div class="content__product-action-list">
-                                    <div class="content__product-amount">
-                                        <div class="product-amount">
-                                            <div class="product-amount-start-l">
-                                            </div>
-                                            <div class="product-amount-start">
-                                                34 <i aria-hidden="true" class="far fa-star"></i>
-                                            </div>
+                                <img class="content__sidebar-user-image"
+                                    src="./image/b48e1609dcdba1ca2cfaa83d52194aa7.jpg" alt="">
+                                <div class="user">
+                                    <div class="user_information">
+                                        <div class="user_information-list">
+                                            <i class="far fa-user"> Profile</i>
                                         </div>
-                                        <div class="product-price">
-                                            $399
+                                        <div class="user_information-list">
+                                            <i class="far fa-envelope"> Inbox</i>
                                         </div>
-                                    </div>
-                                    <div class="product-free">
-                                        <i aria-hidden="true" class="fas fa-shopping-cart"></i> Free Shipping
-                                    </div>
-                                    <div class="product-remove">
-                                        <i aria-hidden="true" class="fas fa-times"></i> REMOVE
-                                    </div>
-                                    <div class="product_action">
-                                        <div class="product-wishlist">
-                                            <i aria-hidden="true" class="far fa-star"></i> MOVE TO WISHLIST
+                                        <div class="user_information-list">
+                                            <i class="far fa-check-square"> Tasks</i>
                                         </div>
-                                        <div class="product-wishlist-head">
-                                            <i aria-hidden="true" class="fas fa-heart"></i> WISHLIST
+                                        <div class="user_information-list">
+                                            <i class="far fa-comment-alt"> Chat</i>
                                         </div>
-                                        <div class="product-add-cart">
-                                            <i aria-hidden="true" class="fas fa-archive"></i> ADD TO CART
+                                        <div class="user_information-list">
+                                            <i class="far fa-heart"> Wish List</i>
+                                        </div>
+                                        <hr>
+                                        <div class="user_information-list">
+                                            <i class="fas fa-sign-out-alt"> Logout</i>
                                         </div>
                                     </div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="content__shop">Shop</div>
+                    <div class="content__category">
+                        <i class="fas fa-bars"></i>
+                        <div class="content_featured">
+                            Featured
+                            <div class="content_featured-down">v</div>
+                        </div>
+                        <i class="fas fa-th"></i>
+                    </div>
+                    <div class="content_search">
+                        <input type="text" class="content_search-input" placeholder="Search here">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <!-- code here -->
+                    <div class="content__shop">Shop</div>
+                    <div class="content__category">
+                        <i class="fas fa-bars"></i>
+                        <div class="content_featured">
+                            Featured
+                            <div class="content_featured-down">v</div>
+                        </div>
+                        <i class="fas fa-th"></i>
+                    </div>
+                    <div class="content_search">
+                        <input type="text" class="content_search-input" placeholder="Search here">
+                        <i class="fas fa-search"></i>
+                    </div>
 
-                                </div>
+                    <!-- Breadcrumb -->
+                    <div class="breadcrumb">
+                        <a href="#" class="breadcrumb__item">Trang chủ</a>
+                        <span class="breadcrumb__separator">/</span>
+                        <a href="#" class="breadcrumb__item">Sản phẩm</a>
+                        <span class="breadcrumb__separator">/</span>
+                        <span class="breadcrumb__item breadcrumb__item--active">Giỏ hàng</span>
+                    </div>
+
+                    <!-- Main Checkout Wizard Container -->
+                    <div class="main-checkout-wizard">
+                        <h2 class="main-checkout-wizard__title">Quy Trình Mua Hàng</h2>
+
+                        <!-- Progress Steps -->
+                        <div class="checkout-steps">
+                            <div class="checkout-step checkout-step--active" data-step="1">
+                                <div class="checkout-step__number">1</div>
+                                <div class="checkout-step__label">Giỏ hàng</div>
+                            </div>
+                            <div class="checkout-step" data-step="2">
+                                <div class="checkout-step__number">2</div>
+                                <div class="checkout-step__label">Thông tin giao hàng</div>
+                            </div>
+                            <div class="checkout-step" data-step="3">
+                                <div class="checkout-step__number">3</div>
+                                <div class="checkout-step__label">Vận chuyển</div>
+                            </div>
+                            <div class="checkout-step" data-step="4">
+                                <div class="checkout-step__number">4</div>
+                                <div class="checkout-step__label">Thanh toán</div>
+                            </div>
+                            <div class="checkout-step" data-step="5">
+                                <div class="checkout-step__number">5</div>
+                                <div class="checkout-step__label">Xác nhận</div>
                             </div>
                         </div>
-                        <div class="content__product-detail">
-                            <div class="content__product-image">
-                                <img alt="Product image" class="product-image" src="./image/pin-xiaomi-gen-3-10000.jpg">
-                            </div>
-                            <div class="content__product-description">
-                                <div class="product-name">Apple Watch Series 4 GPS</div>
-                                <div class="product-description">đẳng cấp từ tên gọi đến từng chi tiết...</div>
-                                <div class="product_info">
-                                    By <a class="product-by" href="#">Apple</a>
-                                    <div class="product-stock">
-                                        In stock
-                                    </div>
-                                    <div class="product-quantity">
-                                        Quantity
-                                    </div>
-                                    <div class="product-quantity-id">
-                                        <div class="product-quantity-decrease">-</div>
-                                        <div class="product-quantity-number">8</div>
-                                        <div class="product-quantity-increase">+</div>
-                                    </div>
-                                    <div class="product-date">
-                                        Delivery by, Sat Mar 23
-                                    </div>
-                                    <div class="product-discount">
-                                        17% Off 4 Offers Available
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="content__product-action">
-                                <div class="content__product-action-list">
-                                    <div class="content__product-amount">
-                                        <div class="product-amount">
-                                            <div class="product-amount-start-l">
+
+                        <!-- Step 1: Shopping Cart -->
+                        <div class="checkout-content checkout-content--active" data-step="1">
+                            <div class="shopping-cart">
+                                <h3 class="shopping-cart__subtitle">Giỏ Hàng Của Bạn</h3>
+
+                                <div class="shopping-cart__container">
+                                    <!-- Cart Items -->
+                                    <div class="cart-items">
+                                        <!-- Cart Item 1 -->
+                                        <div class="cart-item">
+                                            <div class="cart-item__image">
+                                                <img src="./image/iphone-12-1_j388-44_769m-ed.png" alt="iPhone 12">
                                             </div>
-                                            <div class="product-amount-start">
-                                                34 <i aria-hidden="true" class="far fa-star"></i>
+                                            <div class="cart-item__details">
+                                                <h3 class="cart-item__name">iPhone 12 Pro Max 128GB</h3>
+                                                <p class="cart-item__specs">Màu: Xanh Dương | Bộ nhớ: 128GB</p>
+                                                <button class="cart-item__remove">
+                                                    <i class="far fa-trash-alt"></i> Xóa
+                                                </button>
+                                            </div>
+                                            <div class="cart-item__quantity">
+                                                <button class="quantity-btn quantity-btn--decrease">-</button>
+                                                <input type="number" class="quantity-input" value="1" min="1">
+                                                <button class="quantity-btn quantity-btn--increase">+</button>
+                                            </div>
+                                            <div class="cart-item__price">
+                                                <span class="cart-item__unit-price">29.990.000₫</span>
+                                                <span class="cart-item__total-price">29.990.000₫</span>
                                             </div>
                                         </div>
-                                        <div class="product-price">
-                                            $399
-                                        </div>
-                                    </div>
-                                    <div class="product-free">
-                                        <i aria-hidden="true" class="fas fa-shopping-cart"></i> Free Shipping
-                                    </div>
-                                    <div class="product-remove">
-                                        <i aria-hidden="true" class="fas fa-times"></i> REMOVE
-                                    </div>
-                                    <div class="product_action">
-                                        <div class="product-wishlist">
-                                            <i aria-hidden="true" class="far fa-star"></i> MOVE TO WISHLIST
-                                        </div>
-                                        <div class="product-wishlist-head">
-                                            <i aria-hidden="true" class="fas fa-heart"></i> WISHLIST
-                                        </div>
-                                        <div class="product-add-cart">
-                                            <i aria-hidden="true" class="fas fa-archive"></i> ADD TO CART
+
+                                        <!-- Cart Item 2 -->
+                                        <div class="cart-item">
+                                            <div class="cart-item__image">
+                                                <img src="./image/pin-xiaomi-gen-3-10000-h7_4.jpg" alt="Pin dự phòng">
+                                            </div>
+                                            <div class="cart-item__details">
+                                                <h3 class="cart-item__name">Pin Dự Phòng Xiaomi 10000mAh</h3>
+                                                <p class="cart-item__specs">Màu: Đen | Dung lượng: 10000mAh</p>
+                                                <button class="cart-item__remove">
+                                                    <i class="far fa-trash-alt"></i> Xóa
+                                                </button>
+                                            </div>
+                                            <div class="cart-item__quantity">
+                                                <button class="quantity-btn quantity-btn--decrease">-</button>
+                                                <input type="number" class="quantity-input" value="2" min="1">
+                                                <button class="quantity-btn quantity-btn--increase">+</button>
+                                            </div>
+                                            <div class="cart-item__price">
+                                                <span class="cart-item__unit-price">450.000₫</span>
+                                                <span class="cart-item__total-price">900.000₫</span>
+                                            </div>
                                         </div>
                                     </div>
 
+                                    <!-- Cart Summary -->
+                                    <div class="cart-summary">
+                                        <h3 class="cart-summary__title">Tóm Tắt Đơn Hàng</h3>
+
+                                        <div class="cart-summary__row">
+                                            <span>Tạm tính:</span>
+                                            <span class="cart-summary__value">30.890.000₫</span>
+                                        </div>
+
+                                        <div class="cart-summary__row">
+                                            <span>Phí vận chuyển:</span>
+                                            <span class="cart-summary__value">30.000₫</span>
+                                        </div>
+
+                                        <div class="cart-summary__row">
+                                            <span>Thuế VAT (10%):</span>
+                                            <span class="cart-summary__value">3.089.000₫</span>
+                                        </div>
+
+                                        <!-- Discount Code -->
+                                        <div class="discount-code">
+                                            <input type="text" class="discount-code__input" placeholder="Nhập mã giảm giá">
+                                            <button class="discount-code__btn">Áp dụng</button>
+                                        </div>
+
+                                        <div class="cart-summary__discount">
+                                            <span>Giảm giá:</span>
+                                            <span class="cart-summary__value cart-summary__value--discount">-500.000₫</span>
+                                        </div>
+
+                                        <div class="cart-summary__total">
+                                            <span>Tổng cộng:</span>
+                                            <span class="cart-summary__total-value">33.509.000₫</span>
+                                        </div>
+                                    </div>
                                 </div>
+                            </div>
+
+                            <div class="checkout-actions">
+                                <a href="#" class="checkout-btn checkout-btn--back-link">
+                                    <i class="fas fa-arrow-left"></i> Tiếp tục mua sắm
+                                </a>
+                                <button class="checkout-btn checkout-btn--next" onclick="goToStep(2)">
+                                    Tiếp theo <i class="fas fa-arrow-right"></i>
+                                </button>
                             </div>
                         </div>
-                        <div class="content__product-detail">
-                            <div class="content__product-image">
-                                <img alt="Product image" class="product-image" src="./image/iphone-12.png">
-                            </div>
-                            <div class="content__product-description">
-                                <div class="product-name">Apple Watch Series 4 GPS</div>
-                                <div class="product-description">đẳng cấp từ tên gọi đến từng chi tiết...</div>
-                                <div class="product_info">
-                                    By <a class="product-by" href="#">Apple</a>
-                                    <div class="product-stock">
-                                        In stock
-                                    </div>
-                                    <div class="product-quantity">
-                                        Quantity
-                                    </div>
-                                    <div class="product-quantity-id">
-                                        <div class="product-quantity-decrease">-</div>
-                                        <div class="product-quantity-number">8</div>
-                                        <div class="product-quantity-increase">+</div>
-                                    </div>
-                                    <div class="product-date">
-                                        Delivery by, Sat Mar 23
-                                    </div>
-                                    <div class="product-discount">
-                                        17% Off 4 Offers Available
+
+                        <!-- Step 2: Shipping Information -->
+                        <div class="checkout-content" data-step="2">
+                            <div class="checkout-section">
+                                <!-- Login Options -->
+                                <div class="login-options">
+                                    <h3 class="checkout-section__title">Bạn đã có tài khoản?</h3>
+                                    <div class="login-options__buttons">
+                                        <button class="login-option-btn login-option-btn--login">
+                                            <i class="fas fa-sign-in-alt"></i> Đăng nhập
+                                        </button>
+                                        <button class="login-option-btn login-option-btn--guest login-option-btn--active">
+                                            <i class="fas fa-user"></i> Mua hàng với tư cách khách
+                                        </button>
                                     </div>
                                 </div>
+
+                                <!-- Shipping Form -->
+                                <div class="shipping-form">
+                                    <h3 class="checkout-section__title">Thông tin người nhận</h3>
+                                    <form class="form">
+                                        <div class="form__row">
+                                            <div class="form__group">
+                                                <label class="form__label">Họ và tên <span class="required">*</span></label>
+                                                <input type="text" class="form__input" placeholder="Nguyễn Văn A" required>
+                                            </div>
+                                            <div class="form__group">
+                                                <label class="form__label">Số điện thoại <span class="required">*</span></label>
+                                                <input type="tel" class="form__input" placeholder="0123456789" required>
+                                            </div>
+                                        </div>
+
+                                        <div class="form__row">
+                                            <div class="form__group">
+                                                <label class="form__label">Email <span class="required">*</span></label>
+                                                <input type="email" class="form__input" placeholder="example@email.com" required>
+                                            </div>
+                                        </div>
+
+                                        <div class="form__row">
+                                            <div class="form__group">
+                                                <label class="form__label">Tỉnh/Thành phố <span class="required">*</span></label>
+                                                <select class="form__select" required>
+                                                    <option value="">Chọn Tỉnh/Thành phố</option>
+                                                    <option value="hn">Hà Nội</option>
+                                                    <option value="hcm">TP. Hồ Chí Minh</option>
+                                                    <option value="dn">Đà Nẵng</option>
+                                                    <option value="hp">Hải Phòng</option>
+                                                </select>
+                                            </div>
+                                            <div class="form__group">
+                                                <label class="form__label">Quận/Huyện <span class="required">*</span></label>
+                                                <select class="form__select" required>
+                                                    <option value="">Chọn Quận/Huyện</option>
+                                                    <option value="q1">Quận 1</option>
+                                                    <option value="q2">Quận 2</option>
+                                                    <option value="q3">Quận 3</option>
+                                                </select>
+                                            </div>
+                                        </div>
+
+                                        <div class="form__row">
+                                            <div class="form__group">
+                                                <label class="form__label">Phường/Xã <span class="required">*</span></label>
+                                                <select class="form__select" required>
+                                                    <option value="">Chọn Phường/Xã</option>
+                                                    <option value="p1">Phường 1</option>
+                                                    <option value="p2">Phường 2</option>
+                                                    <option value="p3">Phường 3</option>
+                                                </select>
+                                            </div>
+                                        </div>
+
+                                        <div class="form__row">
+                                            <div class="form__group">
+                                                <label class="form__label">Địa chỉ cụ thể <span class="required">*</span></label>
+                                                <textarea class="form__textarea" placeholder="Số nhà, tên đường..." rows="3" required></textarea>
+                                            </div>
+                                        </div>
+
+                                        <div class="form__row">
+                                            <div class="form__group">
+                                                <label class="form__label">Ghi chú đơn hàng (Tùy chọn)</label>
+                                                <textarea class="form__textarea" placeholder="Ghi chú về đơn hàng, ví dụ: thời gian hay chỉ dẫn địa điểm giao hàng chi tiết hơn" rows="3"></textarea>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
                             </div>
-                            <div class="content__product-action">
-                                <div class="content__product-action-list">
-                                    <div class="content__product-amount">
-                                        <div class="product-amount">
-                                            <div class="product-amount-start-l">
+
+                            <div class="checkout-actions">
+                                <button class="checkout-btn checkout-btn--back" onclick="goToStep(1)">
+                                    <i class="fas fa-arrow-left"></i> Quay lại
+                                </button>
+                                <button class="checkout-btn checkout-btn--next" onclick="goToStep(3)">
+                                    Tiếp theo <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Shipping Method -->
+                        <div class="checkout-content" data-step="3">
+                            <div class="checkout-section">
+                                <h3 class="checkout-section__title">Chọn phương thức vận chuyển</h3>
+
+                                <div class="shipping-methods">
+                                    <label class="shipping-method">
+                                        <input type="radio" name="shipping" class="shipping-method__radio" checked>
+                                        <div class="shipping-method__content">
+                                            <div class="shipping-method__info">
+                                                <div class="shipping-method__name">
+                                                    <i class="fas fa-shipping-fast"></i>
+                                                    Giao hàng tiêu chuẩn
+                                                </div>
+                                                <div class="shipping-method__description">
+                                                    Nhận hàng trong 3-5 ngày làm việc
+                                                </div>
                                             </div>
-                                            <div class="product-amount-start">
-                                                34 <i aria-hidden="true" class="far fa-star"></i>
+                                            <div class="shipping-method__price">30.000₫</div>
+                                        </div>
+                                    </label>
+
+                                    <label class="shipping-method">
+                                        <input type="radio" name="shipping" class="shipping-method__radio">
+                                        <div class="shipping-method__content">
+                                            <div class="shipping-method__info">
+                                                <div class="shipping-method__name">
+                                                    <i class="fas fa-rocket"></i>
+                                                    Giao hàng nhanh
+                                                </div>
+                                                <div class="shipping-method__description">
+                                                    Nhận hàng trong 1-2 ngày làm việc
+                                                </div>
+                                            </div>
+                                            <div class="shipping-method__price">60.000₫</div>
+                                        </div>
+                                    </label>
+
+                                    <label class="shipping-method">
+                                        <input type="radio" name="shipping" class="shipping-method__radio">
+                                        <div class="shipping-method__content">
+                                            <div class="shipping-method__info">
+                                                <div class="shipping-method__name">
+                                                    <i class="fas fa-bolt"></i>
+                                                    Giao hàng siêu tốc
+                                                </div>
+                                                <div class="shipping-method__description">
+                                                    Nhận hàng trong 2-4 giờ (nội thành)
+                                                </div>
+                                            </div>
+                                            <div class="shipping-method__price">120.000₫</div>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="checkout-actions">
+                                <button class="checkout-btn checkout-btn--back" onclick="goToStep(2)">
+                                    <i class="fas fa-arrow-left"></i> Quay lại
+                                </button>
+                                <button class="checkout-btn checkout-btn--next" onclick="goToStep(4)">
+                                    Tiếp theo <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 4: Payment Method -->
+                        <div class="checkout-content" data-step="4">
+                            <div class="checkout-section">
+                                <h3 class="checkout-section__title">Chọn phương thức thanh toán</h3>
+
+                                <div class="payment-methods">
+                                    <label class="payment-method">
+                                        <input type="radio" name="payment" class="payment-method__radio" checked>
+                                        <div class="payment-method__content">
+                                            <div class="payment-method__icon">
+                                                <i class="fas fa-money-bill-wave"></i>
+                                            </div>
+                                            <div class="payment-method__info">
+                                                <div class="payment-method__name">Thanh toán khi nhận hàng (COD)</div>
+                                                <div class="payment-method__description">Thanh toán bằng tiền mặt khi nhận hàng</div>
                                             </div>
                                         </div>
-                                        <div class="product-price">
-                                            $399
+                                    </label>
+
+                                    <label class="payment-method">
+                                        <input type="radio" name="payment" class="payment-method__radio">
+                                        <div class="payment-method__content">
+                                            <div class="payment-method__icon">
+                                                <i class="fas fa-credit-card"></i>
+                                            </div>
+                                            <div class="payment-method__info">
+                                                <div class="payment-method__name">Thẻ tín dụng/Ghi nợ</div>
+                                                <div class="payment-method__description">Visa, Mastercard, JCB</div>
+                                            </div>
                                         </div>
-                                    </div>
-                                    <div class="product-free">
-                                        <i aria-hidden="true" class="fas fa-shopping-cart"></i> Free Shipping
-                                    </div>
-                                    <div class="product-remove">
-                                        <i aria-hidden="true" class="fas fa-times"></i> REMOVE
-                                    </div>
-                                    <div class="product_action">
-                                        <div class="product-wishlist">
-                                            <i aria-hidden="true" class="far fa-star"></i> MOVE TO WISHLIST
+                                    </label>
+
+                                    <label class="payment-method">
+                                        <input type="radio" name="payment" class="payment-method__radio">
+                                        <div class="payment-method__content">
+                                            <div class="payment-method__icon">
+                                                <i class="fas fa-wallet"></i>
+                                            </div>
+                                            <div class="payment-method__info">
+                                                <div class="payment-method__name">Ví điện tử</div>
+                                                <div class="payment-method__description">Momo, ZaloPay, VNPay</div>
+                                            </div>
                                         </div>
-                                        <div class="product-wishlist-head">
-                                            <i aria-hidden="true" class="fas fa-heart"></i> WISHLIST
+                                    </label>
+
+                                    <label class="payment-method">
+                                        <input type="radio" name="payment" class="payment-method__radio">
+                                        <div class="payment-method__content">
+                                            <div class="payment-method__icon">
+                                                <i class="fas fa-university"></i>
+                                            </div>
+                                            <div class="payment-method__info">
+                                                <div class="payment-method__name">Chuyển khoản ngân hàng</div>
+                                                <div class="payment-method__description">Chuyển khoản qua Internet Banking</div>
+                                            </div>
                                         </div>
-                                        <div class="product-add-cart">
-                                            <i aria-hidden="true" class="fas fa-archive"></i> ADD TO CART
+                                    </label>
+                                </div>
+
+                                <!-- Card Payment Form (shown when card option selected) -->
+                                <div class="card-payment-form" style="display: none;">
+                                    <form class="form">
+                                        <div class="form__row">
+                                            <div class="form__group">
+                                                <label class="form__label">Số thẻ <span class="required">*</span></label>
+                                                <input type="text" class="form__input" placeholder="1234 5678 9012 3456" maxlength="19">
+                                                <div class="card-icons">
+                                                    <i class="fab fa-cc-visa"></i>
+                                                    <i class="fab fa-cc-mastercard"></i>
+                                                    <i class="fab fa-cc-jcb"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="form__row">
+                                            <div class="form__group">
+                                                <label class="form__label">Tên trên thẻ <span class="required">*</span></label>
+                                                <input type="text" class="form__input" placeholder="NGUYEN VAN A">
+                                            </div>
+                                        </div>
+
+                                        <div class="form__row">
+                                            <div class="form__group">
+                                                <label class="form__label">Ngày hết hạn <span class="required">*</span></label>
+                                                <input type="text" class="form__input" placeholder="MM/YY" maxlength="5">
+                                            </div>
+                                            <div class="form__group">
+                                                <label class="form__label">CVV <span class="required">*</span></label>
+                                                <input type="text" class="form__input" placeholder="123" maxlength="3">
+                                            </div>
+                                        </div>
+
+                                        <div class="security-notice">
+                                            <i class="fas fa-lock"></i>
+                                            Thông tin của bạn được mã hóa và bảo mật
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+
+                            <div class="checkout-actions">
+                                <button class="checkout-btn checkout-btn--back" onclick="goToStep(3)">
+                                    <i class="fas fa-arrow-left"></i> Quay lại
+                                </button>
+                                <button class="checkout-btn checkout-btn--next" onclick="goToStep(5)">
+                                    Tiếp theo <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 5: Order Review & Confirmation -->
+                        <div class="checkout-content" data-step="5">
+                            <div class="checkout-section">
+                                <h3 class="checkout-section__title">Xác nhận đơn hàng</h3>
+
+                                <div class="order-review">
+                                    <!-- Order Items Review -->
+                                    <div class="order-review__section">
+                                        <h4 class="order-review__subtitle">
+                                            <i class="fas fa-shopping-bag"></i> Sản phẩm đã chọn
+                                        </h4>
+                                        <div class="order-review__items">
+                                            <div class="review-item">
+                                                <img src="./image/iphone-12-1_j388-44_769m-ed.png" alt="iPhone 12" class="review-item__image">
+                                                <div class="review-item__info">
+                                                    <div class="review-item__name">iPhone 12 Pro Max 128GB</div>
+                                                    <div class="review-item__quantity">Số lượng: 1</div>
+                                                </div>
+                                                <div class="review-item__price">29.990.000₫</div>
+                                            </div>
+                                            <div class="review-item">
+                                                <img src="./image/pin-xiaomi-gen-3-10000-h7_4.jpg" alt="Pin dự phòng" class="review-item__image">
+                                                <div class="review-item__info">
+                                                    <div class="review-item__name">Pin Dự Phòng Xiaomi 10000mAh</div>
+                                                    <div class="review-item__quantity">Số lượng: 2</div>
+                                                </div>
+                                                <div class="review-item__price">900.000₫</div>
+                                            </div>
                                         </div>
                                     </div>
 
+                                    <!-- Shipping Info Review -->
+                                    <div class="order-review__section">
+                                        <h4 class="order-review__subtitle">
+                                            <i class="fas fa-map-marker-alt"></i> Thông tin giao hàng
+                                        </h4>
+                                        <div class="order-review__info">
+                                            <p><strong>Người nhận:</strong> Nguyễn Văn A</p>
+                                            <p><strong>Số điện thoại:</strong> 0123456789</p>
+                                            <p><strong>Email:</strong> example@email.com</p>
+                                            <p><strong>Địa chỉ:</strong> 123 Đường ABC, Phường 1, Quận 1, TP. Hồ Chí Minh</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Shipping Method Review -->
+                                    <div class="order-review__section">
+                                        <h4 class="order-review__subtitle">
+                                            <i class="fas fa-truck"></i> Phương thức vận chuyển
+                                        </h4>
+                                        <div class="order-review__info">
+                                            <p>Giao hàng tiêu chuẩn - 30.000₫</p>
+                                            <p class="text-muted">Dự kiến giao hàng: 3-5 ngày làm việc</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Payment Method Review -->
+                                    <div class="order-review__section">
+                                        <h4 class="order-review__subtitle">
+                                            <i class="fas fa-credit-card"></i> Phương thức thanh toán
+                                        </h4>
+                                        <div class="order-review__info">
+                                            <p>Thanh toán khi nhận hàng (COD)</p>
+                                        </div>
+                                    </div>
+
+                                    <!-- Order Summary -->
+                                    <div class="order-review__section order-review__summary">
+                                        <h4 class="order-review__subtitle">
+                                            <i class="fas fa-file-invoice-dollar"></i> Chi tiết thanh toán
+                                        </h4>
+                                        <div class="order-summary-details">
+                                            <div class="summary-row">
+                                                <span>Tạm tính:</span>
+                                                <span>30.890.000₫</span>
+                                            </div>
+                                            <div class="summary-row">
+                                                <span>Phí vận chuyển:</span>
+                                                <span>30.000₫</span>
+                                            </div>
+                                            <div class="summary-row">
+                                                <span>Thuế VAT (10%):</span>
+                                                <span>3.089.000₫</span>
+                                            </div>
+                                            <div class="summary-row summary-row--discount">
+                                                <span>Giảm giá:</span>
+                                                <span>-500.000₫</span>
+                                            </div>
+                                            <div class="summary-row summary-row--total">
+                                                <span>Tổng cộng:</span>
+                                                <span>33.509.000₫</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Terms and Conditions -->
+                                    <div class="order-review__terms">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" class="checkbox-input">
+                                            <span>Tôi đã đọc và đồng ý với <a href="#">Điều khoản và Điều kiện</a> của cửa hàng</span>
+                                        </label>
+                                    </div>
                                 </div>
+                            </div>
+
+                            <div class="checkout-actions">
+                                <button class="checkout-btn checkout-btn--back" onclick="goToStep(4)">
+                                    <i class="fas fa-arrow-left"></i> Quay lại
+                                </button>
+                                <button class="checkout-btn checkout-btn--place-order" onclick="showThankYouPage()">
+                                    <i class="fas fa-check-circle"></i> Hoàn Tất Đặt Hàng
+                                </button>
                             </div>
                         </div>
                     </div>
-                    <div class="content__cart">
-                        <div class="content__cart-list">
-                            <div class="content__cart-option">
-                                Options
-                                <div class="content__cart-options">
-                                    <div class="content__cart-coupon">
-                                        Coupons
-                                    </div>
-                                    <a class="content__cart-apply" href="#">Apply</a>
+
+                    <!-- Thank You Page -->
+                    <div class="thank-you-page" style="display: none;">
+                        <div class="thank-you-page__content">
+                            <div class="thank-you-page__icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <h2 class="thank-you-page__title">Đặt Hàng Thành Công!</h2>
+                            <p class="thank-you-page__message">
+                                Cảm ơn bạn đã mua sắm tại OneTech. Đơn hàng của bạn đã được tiếp nhận và đang được xử lý.
+                            </p>
+
+                            <div class="order-confirmation">
+                                <div class="order-confirmation__item">
+                                    <span class="order-confirmation__label">Mã đơn hàng:</span>
+                                    <span class="order-confirmation__value">#OT2025101101</span>
+                                </div>
+                                <div class="order-confirmation__item">
+                                    <span class="order-confirmation__label">Ngày đặt hàng:</span>
+                                    <span class="order-confirmation__value">11/10/2025</span>
+                                </div>
+                                <div class="order-confirmation__item">
+                                    <span class="order-confirmation__label">Tổng tiền:</span>
+                                    <span class="order-confirmation__value">33.509.000₫</span>
                                 </div>
                             </div>
-                            <hr>
-                            <div class="content__cart-price-detail">
-                                Price Details
-                                <div class="content__cart-price-details">
-                                    <div class="content__cart-total">
-                                        Total MRP
-                                    </div>
-                                    <div class="content__cart-total-mrp">
-                                        $598
-                                    </div>
+
+                            <div class="thank-you-page__summary">
+                                <h3>Sản phẩm đã đặt</h3>
+                                <div class="order-summary-item">
+                                    <span>iPhone 12 Pro Max 128GB (x1)</span>
+                                    <span>29.990.000₫</span>
                                 </div>
-                                <div class="content__cart-price-details">
-                                    <div class="content__cart-total">
-                                        Bag Discount
-                                    </div>
-                                    <div class="content__cart-total-bag">
-                                        -$25
-                                    </div>
-                                </div>
-                                <div class="content__cart-price-details">
-                                    <div class="content__cart-total">
-                                        Estimated Tax
-                                    </div>
-                                    <div class="content__cart-total-estimated">
-                                        $1.3
-                                    </div>
-                                </div>
-                                <div class="content__cart-price-details">
-                                    <div class="content__cart-total">
-                                        EMI Eligibility
-                                    </div>
-                                    <a class="content__cart-total-emi" href="#">Details </a>
-                                </div>
-                                <div class="content__cart-price-details">
-                                    <div class="content__cart-total">
-                                        Delivery Charges
-                                    </div>
-                                    <div class="content__cart-total-delivery">
-                                        Free
-                                    </div>
-                                </div>
-                                <hr>
-                                <div class="content__cart-price-details">
-                                    <div class="content__cart-totals">
-                                        Totle
-                                    </div>
-                                    <div class="content__cart-total-totals">
-                                        $574.3
-                                    </div>
+                                <div class="order-summary-item">
+                                    <span>Pin Dự Phòng Xiaomi 10000mAh (x2)</span>
+                                    <span>900.000₫</span>
                                 </div>
                             </div>
-                            <div class="content__cart-order">
-                                PLEASE ORDER
+
+                            <div class="thank-you-page__next-steps">
+                                <h3>Các bước tiếp theo</h3>
+                                <ul>
+                                    <li><i class="fas fa-envelope"></i> Bạn sẽ nhận được email xác nhận trong vài phút tới</li>
+                                    <li><i class="fas fa-phone"></i> Chúng tôi sẽ liên hệ để xác nhận đơn hàng trong 24 giờ</li>
+                                    <li><i class="fas fa-truck"></i> Đơn hàng sẽ được giao trong 3-5 ngày làm việc</li>
+                                    <li><i class="fas fa-headset"></i> Liên hệ hotline 1900-xxxx nếu cần hỗ trợ</li>
+                                </ul>
+                            </div>
+
+                            <div class="thank-you-page__actions">
+                                <button class="thank-you-btn thank-you-btn--primary">
+                                    <i class="fas fa-list"></i> Theo Dõi Đơn Hàng
+                                </button>
+                                <button class="thank-you-btn thank-you-btn--secondary">
+                                    <i class="fas fa-shopping-bag"></i> Tiếp Tục Mua Sắm
+                                </button>
+                                <button class="thank-you-btn thank-you-btn--tertiary">
+                                    <i class="fas fa-user-plus"></i> Tạo Tài Khoản
+                                </button>
+                            </div>
+
+                            <div class="thank-you-page__support">
+                                <p>Cần hỗ trợ? <a href="#">Liên hệ với chúng tôi</a></p>
                             </div>
                         </div>
                     </div>
+
                 </div>
             </div>
         </div>
     </div>
-</div>
+    </div>
+    <script>
+        // Wizard navigation functions
+        function goToStep(stepNumber) {
+            // Hide all content
+            document.querySelectorAll('.checkout-content').forEach(content => {
+                content.classList.remove('checkout-content--active');
+            });
+
+            // Show selected content
+            document.querySelector(`.checkout-content[data-step="${stepNumber}"]`).classList.add('checkout-content--active');
+
+            // Update step indicators
+            document.querySelectorAll('.checkout-step').forEach((step, index) => {
+                step.classList.remove('checkout-step--active', 'checkout-step--completed');
+
+                const currentStepNumber = index + 1;
+                if (currentStepNumber === stepNumber) {
+                    step.classList.add('checkout-step--active');
+                } else if (currentStepNumber < stepNumber) {
+                    step.classList.add('checkout-step--completed');
+                }
+            });
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function showThankYouPage() {
+            document.querySelector('.main-checkout-wizard').style.display = 'none';
+            document.querySelector('.thank-you-page').style.display = 'block';
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
 </body>
 
 </html>
