@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<style>
+    table {
+        border-collapse: collapse;
+    }
+
+    td {
+        width: 20px;
+        height: 20px;
+        border: 1px solid #ccc;
+    }
+
+    .snake {
+        background-color: green;
+    }
+
+    .food {
+        background-color: red;
+    }
+</style>
+<body>
+<table id="board"></table>
+</body>
+<script>
+    const rows = 20;
+    const cols = 20;
+    const board = document.getElementById("board");
+    let snake = [{r: 10, c: 10}]; // đầu rắn ở giữa
+    let direction = "RIGHT"; // hướng ban đầu
+    let food = {r: 5, c: 5}; // vị trí thức ăn
+
+    for (let r = 0; r < rows; r++) {
+        const row = document.createElement("tr");
+        for (let c = 0; c < cols; c++) {
+            const cell = document.createElement("td");
+            cell.id = `${r}-${c}`; // giúp ta dễ tìm ô
+            row.appendChild(cell);
+        }
+        board.appendChild(row);
+    }
+
+
+    function draw() {
+        // Xóa bảng
+        document.querySelectorAll("td").forEach(td => {
+            td.className = "";
+        });
+
+        // Vẽ thức ăn
+        document.getElementById(`${food.r}-${food.c}`).classList.add("food");
+
+        // Vẽ rắn
+        snake.forEach(part => {
+            document.getElementById(`${part.r}-${part.c}`).classList.add("snake");
+        });
+    }
+
+    document.addEventListener("keydown", e => {
+        if (e.key === "ArrowUp" && direction !== "DOWN") direction = "UP";
+        if (e.key === "ArrowDown" && direction !== "UP") direction = "DOWN";
+        if (e.key === "ArrowLeft" && direction !== "RIGHT") direction = "LEFT";
+        if (e.key === "ArrowRight" && direction !== "LEFT") direction = "RIGHT";
+    });
+    draw();
+
+    function move() {
+        const head = {...snake[0]};
+
+        if (direction === "UP") head.r--;
+        if (direction === "DOWN") head.r++;
+        if (direction === "LEFT") head.c--;
+        if (direction === "RIGHT") head.c++;
+
+        // Kiểm tra va chạm tường
+        if (head.r < 0 || head.c < 0 || head.r >= rows || head.c >= cols) {
+            alert("Game Over!");
+            clearInterval(game);
+            return;
+        }
+
+        // Kiểm tra ăn thức ăn
+        if (head.r === food.r && head.c === food.c) {
+            snake.unshift(head);
+            placeFood();
+        } else {
+            snake.unshift(head);
+            snake.pop(); // bỏ đuôi
+        }
+
+        draw();
+    }
+
+    const game = setInterval(move, 100);
+
+    function placeFood() {
+        let newFood;
+        while (true) {
+            newFood = {
+                r: Math.floor(Math.random() * rows),
+                c: Math.floor(Math.random() * cols)
+            };
+            if (!snake.some(part => part.r === newFood.r && part.c === newFood.c)) break;
+        }
+        food = newFood;
+    }
+
+</script>
+</html>
