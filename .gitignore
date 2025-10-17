@@ -1,0 +1,44 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build / output
+dist/
+build/
+out/
+public/build/
+
+# Coverage / reports
+coverage/
+coverage-*
+report/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor (WebStorm)
+.idea/
+*.iml
+.vscode/
+
+# TypeScript
+*.tsbuildinfo
+*.d.ts
+
+# Misc caches/temp
+.cache/
+.sass-cache/
+tmp/
+temp/

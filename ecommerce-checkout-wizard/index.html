@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta content="IE=edge" http-equiv="X-UA-Compatible">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <link crossorigin="anonymous" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+          integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" rel="stylesheet"/>
+    <link href="https://fonts.gstatic.com" rel="preconnect">
+    <link
+            href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,300;0,500;1,100;1,200;1,300&display=swap"
+            rel="stylesheet">
+    <title>Document</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+<div class="main">
+    <div class="row">
+        <input class="check-sidebar" hidden id="check-sidebar" name="" type="checkbox">
+        <input class="check-notification" hidden id="check-notification" name="" type="checkbox">
+        <div class="sidebar">
+            <div class="sidebar__main">
+                <div class="sidebar__logo">
+                    <div class="sidebar__logo-mobile">
+                        <div class="sidebar__logo-image">
+                            <img alt="Logo" class="sidebar__logo-image-v" src="./image/logo.jpg">
+                            <div class="sidebar__logo-title">OneTech</div>
+                        </div>
+                        <div class="sidebar__logo-close">
+                            <label for="check-sidebar"> <i aria-hidden="true" class="far fa-times-circle"></i><span
+                                    class="sr-only">Close sidebar</span></label>
+                        </div>
+                    </div>
+                </div>
+                <div class="sidebar__dashboard">
+                    <div class="sidebar__dashboard-icon">
+                        <i aria-hidden="true" class="fas fa-home"></i>
+                    </div>
+                    <div class="sidebar__dashboard-title">
+                        Dashboard
+                    </div>
+                </div>
+                <div class="sidebar__analyst">
+                    <div class="sidebar__analyst-icon">
+                        <i aria-hidden="true" class="fas fa-adjust"></i>
+                    </div>
+                    <div class="sidebar__analyst-title">
+                        Analyst
+                    </div>
+                </div>
+                <div class="sidebar__ecommerce">
+                    <div class="sidebar__ecommerce-title">
+                        eCommerce
+                    </div>
+                    <div class="sidebar__ecommerce-icon">
+                        <i aria-hidden="true" class="fas fa-adjust"></i>
+                    </div>
+                </div>
+                <div class="sidebar__title">ADD</div>
+                <div class="sidebar__ui-down">
+                    <div class="sidebar__ui-title">
+                        <i aria-hidden="true" class="far fa-envelope"></i> <span>Email</span>
+                    </div>
+                </div>
+                <div class="sidebar__ui-down">
+                    <div class="sidebar__ui-title">
+                        <i aria-hidden="true" class="far fa-comment-alt"></i> <span>Chat</span>
+                    </div>
+                </div>
+                <div class="sidebar__ui-down">
+                    <div class="sidebar__ui-title">
+                        <i aria-hidden="true" class="far fa-check-square"></i> <span>Todo</span>
+                    </div>
+                </div>
+                <div class="sidebar__ui-down">
+                    <div class="sidebar__ui-title">
+                        <i aria-hidden="true" class="far fa-calendar-alt"></i> <span>Calendar</span>
+                    </div>
+                </div>
+                <div class="sidebar__title">UI</div>
+                <input aria-controls="sidebar_children" aria-expanded="false" class="sidebar__grid-check" hidden id="sidebar__grid-check"
+                       name="" type="checkbox">
+                <!-- grid toggle -->
+                <label class="sidebar__ui-grid" for="sidebar__grid-check">
+                    <span class="sidebar__ui-title">
+                        <i aria-hidden="true" class="fas fa-border-all"></i> <span>Grid</span>
+                    </span>
+                    <span class="sidebar__ui-icon">&gt;</span>
+                    <span class="sidebar__ui-icon-down">v</span>
+                </label>
+                <ul class="sidebar_children" id="sidebar_children">
+                    <li>
+                        <div class="sidebar__ui-grid">
+                            <div class="sidebar__ui-title">
+                                <i aria-hidden="true" class="far fa-smile-wink"></i> <span>Grid 1</span>
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="sidebar__ui-grid">
+                            <div class="sidebar__ui-title">
+                                <i aria-hidden="true" class="far fa-smile-wink"></i> <span>Grid 2</span>
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="sidebar__ui-grid">
+                            <div class="sidebar__ui-title">
+                                <i aria-hidden="true" class="far fa-smile-wink"></i> <span>Grid 3</span>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+                <!-- end grid -->
+                <div class="sidebar__ui-down">
+                    <div class="sidebar__ui-title">
+                        <i aria-hidden="true" class="fas fa-tint"></i> <span>Color</span>
+                    </div>
+                </div>
+                <div class="sidebar__ui-down">
+                    <div class="sidebar__ui-title">
+                        <i aria-hidden="true" class="far fa-credit-card"></i> <span>Cart</span>
+                    </div>
+                    <div class="sidebar__ui-icon">
+                        &gt;
+                    </div>
+                </div>
+                <div class="sidebar__ui-down">
+                    <div class="sidebar__ui-title">
+                        <i aria-hidden="true" class="fas fa-table"></i> <span>Table</span>
+                    </div>
+                </div>
+                <div class="sidebar__ui-down">
+                    <div class="sidebar__ui-title">
+                        <i aria-hidden="true" class="fas fa-igloo"></i> <span>Component</span>
+                    </div>
+                    <div class="sidebar__ui-icon">
+                        &gt;
+                    </div>
+                </div>
+                <div class="sidebar__title">FORM</div>
+                <div class="sidebar__ui-down">
+                    <div class="sidebar__ui-title">
+                        <i aria-hidden="true" class="fas fa-mail-bulk"></i> <span>Form Elements</span>
+                    </div>
+                    <div class="sidebar__ui-icon">
+                        &gt;
+                    </div>
+                </div>
+                <div class="sidebar__ui-down">
+                    <div class="sidebar__ui-title">
+                        <i aria-hidden="true" class="far fa-square"></i> <span>Form Layouts</span>
+                    </div>
+                </div>
+                <div class="sidebar__ui-down">
+                    <div class="sidebar__ui-title">
+                        <i aria-hidden="true" class="far fa-file"></i> <span>Form Wizard</span>
+                    </div>
+                </div>
+                <div class="sidebar__ui-down">
+                    <div class="sidebar__ui-title">
+                        <i aria-hidden="true" class="far fa-check-circle"></i> <span>Validation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="notification">
+            <div class="notification__new">
+                <div class="notification__new-count">
+                    5 New
+                </div>
+                <div class="notification__new-app">
+                    App Notifications
+                </div>
+            </div>
+            <div class="notification__new__info">
+                <a class="notification__new__info-title" href="#">
+                    <i aria-hidden="true" class="far fa-comment-alt"></i>
+                    <div class="notification__new__info-name">
+                        New message
+                        <div class="notification__new__info-description">Are your going meet tonight</div>
+                    </div>
+                </a>
+                <div class="notification__new__info-time">
+                    10 sec ago
+                </div>
+            </div>
+            <hr>
+            <div class="notification__new__info">
+                <a class="notification__new__info-title-error" href="#">
+                    <i aria-hidden="true" class="fas fa-exclamation-circle"></i>
+                    <div class="notification__new__info-name">
+                        Error
+                        <div class="notification__new__info-description">Are your going meet tonight</div>
+                    </div>
+                </a>
+                <div class="notification__new__info-time">
+                    10 sec ago
+                </div>
+            </div>
+            <hr>
+            <div class="notification__new__info">
+                <a class="notification__new__info-title" href="#">
+                    <i aria-hidden="true" class="far fa-comment-alt"></i>
+                    <div class="notification__new__info-name">
+                        New message
+                        <div class="notification__new__info-description">Are your going meet tonight</div>
+                    </div>
+                </a>
+                <div class="notification__new__info-time">
+                    10 sec ago
+                </div>
+            </div>
+            <hr>
+            <div class="notification__new__info">
+                <a class="notification__new__info-title-mail" href="#">
+                    <i aria-hidden="true" class="far fa-envelope"></i>
+                    <div class="notification__new__info-name">
+                        New mail
+                        <div class="notification__new__info-description">Are your going meet tonight</div>
+                    </div>
+                </a>
+                <div class="notification__new__info-time">
+                    10 sec ago
+                </div>
+            </div>
+        </div>
+        <div class="content">
+            <div class="container">
+                <div class="content__sidebar-top">
+                    <div class="content__sidebar-left">
+                        <div class="content__sidebar-left-list">
+                            <i aria-hidden="true" class="far fa-check-square"></i>
+                            <i aria-hidden="true" class="far fa-comment-alt"></i>
+                            <i aria-hidden="true" class="far fa-envelope"></i>
+                            <i aria-hidden="true" class="far fa-calendar-alt"></i>
+                            <i aria-hidden="true" class="far fa-star"></i>
+                        </div>
+                        <label aria-label="Open sidebar" for="check-sidebar"><i aria-hidden="true"
+                                                                                class="fas fa-bars"></i></label>
+                    </div>
+                    <div class="content__sidebar-right">
+                        <div class="content__sidebar-english">
+                            English
+                        </div>
+                        <img alt="Flag" class="flag" src="./image/flag.png">
+                        <a class="notification_bell" href="#">
+                            <label for="check-notification"> <i aria-hidden="true" class="far fa-bell"></i></label>
+                            <span class="notification_bell-number">6</span>
+                        </a>
+                        <a class="notification_cart" href="#">
+                            <i aria-hidden="true" class="fas fa-shopping-cart"></i>
+                            <span class="notification_cart-number">5</span>
+                        </a>
+                        <i aria-hidden="true" class="fas fa-search"></i>
+                        <!-- move checkbox before label and dropdown outside label for valid markup -->
+                        <input class="check-user" hidden id="check-user" name="" type="checkbox">
+                        <label class="content__sidebar-user" for="check-user">
+                            <span class="content__sidebar-user-name">
+                                John
+                                <span class="content__sidebar-user-gender">men</span>
+                            </span>
+                            <img alt="User avatar" class="content__sidebar-user-image"
+                                 src="image/user-avatar.jpg">
+                        </label>
+                        <div class="user">
+                            <div class="user_information">
+                                <div class="user_information-list">
+                                    <i aria-hidden="true" class="far fa-user"></i> <span>Profile</span>
+                                </div>
+                                <div class="user_information-list">
+                                    <i aria-hidden="true" class="far fa-envelope"></i> <span>Inbox</span>
+                                </div>
+                                <div class="user_information-list">
+                                    <i aria-hidden="true" class="far fa-check-square"></i> <span>Tasks</span>
+                                </div>
+                                <div class="user_information-list">
+                                    <i aria-hidden="true" class="far fa-comment-alt"></i> <span>Chat</span>
+                                </div>
+                                <div class="user_information-list">
+                                    <i aria-hidden="true" class="far fa-heart"></i> <span>Wish List</span>
+                                </div>
+                                <hr>
+                                <div class="user_information-list">
+                                    <i aria-hidden="true" class="fas fa-sign-out-alt"></i> <span>Logout</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="content__shop">Shop</div>
+                <div class="content__category">
+                    <i aria-hidden="true" class="fas fa-bars"></i>
+                    <div class="content_featured">
+                        Featured
+                        <div class="content_featured-down">v</div>
+                    </div>
+                    <i aria-hidden="true" class="fas fa-th"></i>
+                </div>
+                <div class="content_search">
+                    <input aria-label="Search" class="content_search-input" placeholder="Search here" type="text">
+                    <i aria-hidden="true" class="fas fa-search"></i>
+                </div>
+                <div class="content__checkout">
+                    <div class="content__checkout__left">
+                        <div class="content__checkout-title">
+                            Checkout
+                        </div>
+                        <i aria-hidden="true" class="fas fa-home"></i>
+                        <div class="content__checkout-step">
+                            &gt;&gt;
+                        </div>
+                        <div class="content__checkout-ecommerce">
+                            eCommerce
+                        </div>
+                        <div class="content__checkout-step">
+                            &gt;&gt;
+                        </div>
+                        <div class="content__checkout-checkout">
+                            Checkout
+                        </div>
+                    </div>
+                    <div class="content__setting">
+                        <i aria-hidden="true" class="fas fa-cog"></i>
+                    </div>
+                </div>
+                <input class="content__process-check-2" hidden id="content__process-check-2" name="" type="checkbox">
+                <div class="content__process">
+                    <div class="content__process-one">
+                        <div class="content__process-number-one">1</div>
+                    </div>
+                    <div class="content__process-step"></div>
+                    <label class="content__process-two" for="content__process-check-2">
+                        <span class="content__process-number-two">2</span>
+                    </label>
+                    <div class="content__process-three">
+                        <div class="content__process-number-three">3</div>
+                    </div>
+                </div>
+                <div class="content__txt">
+                    <h1>Hello</h1>
+                </div>
+                <div class="content__product">
+                    <div class="content__main__product">
+                        <div class="content__product-detail">
+                            <div class="content__product-image">
+                                <img alt="Product image" class="product-image"
+                                     src="image/apple-watch.jpg">
+                            </div>
+                            <div class="content__product-description">
+                                <div class="product-name">Apple Watch Series 4 GPS</div>
+                                <div class="product-description">đẳng cấp từ tên gọi đến từng chi tiết...</div>
+                                <div class="product_info">
+                                    By <a class="product-by" href="#">Apple</a>
+                                    <div class="product-stock">
+                                        In stock
+                                    </div>
+                                    <div class="product-quantity">
+                                        Quantity
+                                    </div>
+                                    <div class="product-quantity-id">
+                                        <div class="product-quantity-decrease">-</div>
+                                        <div class="product-quantity-number">8</div>
+                                        <div class="product-quantity-increase">+</div>
+                                    </div>
+                                    <div class="product-date">
+                                        Delivery by, Sat Mar 23
+                                    </div>
+                                    <div class="product-discount">
+                                        17% Off 4 Offers Available
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content__product-action">
+                                <div class="content__product-action-list">
+                                    <div class="content__product-amount">
+                                        <div class="product-amount">
+                                            <div class="product-amount-start-l">
+                                            </div>
+                                            <div class="product-amount-start">
+                                                34 <i aria-hidden="true" class="far fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="product-price">
+                                            $399
+                                        </div>
+                                    </div>
+                                    <div class="product-free">
+                                        <i aria-hidden="true" class="fas fa-shopping-cart"></i> Free Shipping
+                                    </div>
+                                    <div class="product-remove">
+                                        <i aria-hidden="true" class="fas fa-times"></i> REMOVE
+                                    </div>
+                                    <div class="product_action">
+                                        <div class="product-wishlist">
+                                            <i aria-hidden="true" class="far fa-star"></i> MOVE TO WISHLIST
+                                        </div>
+                                        <div class="product-wishlist-head">
+                                            <i aria-hidden="true" class="fas fa-heart"></i> WISHLIST
+                                        </div>
+                                        <div class="product-add-cart">
+                                            <i aria-hidden="true" class="fas fa-archive"></i> ADD TO CART
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="content__product-detail">
+                            <div class="content__product-image">
+                                <img alt="Product image" class="product-image" src="./image/pin-xiaomi-gen-3-10000.jpg">
+                            </div>
+                            <div class="content__product-description">
+                                <div class="product-name">Apple Watch Series 4 GPS</div>
+                                <div class="product-description">đẳng cấp từ tên gọi đến từng chi tiết...</div>
+                                <div class="product_info">
+                                    By <a class="product-by" href="#">Apple</a>
+                                    <div class="product-stock">
+                                        In stock
+                                    </div>
+                                    <div class="product-quantity">
+                                        Quantity
+                                    </div>
+                                    <div class="product-quantity-id">
+                                        <div class="product-quantity-decrease">-</div>
+                                        <div class="product-quantity-number">8</div>
+                                        <div class="product-quantity-increase">+</div>
+                                    </div>
+                                    <div class="product-date">
+                                        Delivery by, Sat Mar 23
+                                    </div>
+                                    <div class="product-discount">
+                                        17% Off 4 Offers Available
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content__product-action">
+                                <div class="content__product-action-list">
+                                    <div class="content__product-amount">
+                                        <div class="product-amount">
+                                            <div class="product-amount-start-l">
+                                            </div>
+                                            <div class="product-amount-start">
+                                                34 <i aria-hidden="true" class="far fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="product-price">
+                                            $399
+                                        </div>
+                                    </div>
+                                    <div class="product-free">
+                                        <i aria-hidden="true" class="fas fa-shopping-cart"></i> Free Shipping
+                                    </div>
+                                    <div class="product-remove">
+                                        <i aria-hidden="true" class="fas fa-times"></i> REMOVE
+                                    </div>
+                                    <div class="product_action">
+                                        <div class="product-wishlist">
+                                            <i aria-hidden="true" class="far fa-star"></i> MOVE TO WISHLIST
+                                        </div>
+                                        <div class="product-wishlist-head">
+                                            <i aria-hidden="true" class="fas fa-heart"></i> WISHLIST
+                                        </div>
+                                        <div class="product-add-cart">
+                                            <i aria-hidden="true" class="fas fa-archive"></i> ADD TO CART
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="content__product-detail">
+                            <div class="content__product-image">
+                                <img alt="Product image" class="product-image" src="./image/iphone-12.png">
+                            </div>
+                            <div class="content__product-description">
+                                <div class="product-name">Apple Watch Series 4 GPS</div>
+                                <div class="product-description">đẳng cấp từ tên gọi đến từng chi tiết...</div>
+                                <div class="product_info">
+                                    By <a class="product-by" href="#">Apple</a>
+                                    <div class="product-stock">
+                                        In stock
+                                    </div>
+                                    <div class="product-quantity">
+                                        Quantity
+                                    </div>
+                                    <div class="product-quantity-id">
+                                        <div class="product-quantity-decrease">-</div>
+                                        <div class="product-quantity-number">8</div>
+                                        <div class="product-quantity-increase">+</div>
+                                    </div>
+                                    <div class="product-date">
+                                        Delivery by, Sat Mar 23
+                                    </div>
+                                    <div class="product-discount">
+                                        17% Off 4 Offers Available
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content__product-action">
+                                <div class="content__product-action-list">
+                                    <div class="content__product-amount">
+                                        <div class="product-amount">
+                                            <div class="product-amount-start-l">
+                                            </div>
+                                            <div class="product-amount-start">
+                                                34 <i aria-hidden="true" class="far fa-star"></i>
+                                            </div>
+                                        </div>
+                                        <div class="product-price">
+                                            $399
+                                        </div>
+                                    </div>
+                                    <div class="product-free">
+                                        <i aria-hidden="true" class="fas fa-shopping-cart"></i> Free Shipping
+                                    </div>
+                                    <div class="product-remove">
+                                        <i aria-hidden="true" class="fas fa-times"></i> REMOVE
+                                    </div>
+                                    <div class="product_action">
+                                        <div class="product-wishlist">
+                                            <i aria-hidden="true" class="far fa-star"></i> MOVE TO WISHLIST
+                                        </div>
+                                        <div class="product-wishlist-head">
+                                            <i aria-hidden="true" class="fas fa-heart"></i> WISHLIST
+                                        </div>
+                                        <div class="product-add-cart">
+                                            <i aria-hidden="true" class="fas fa-archive"></i> ADD TO CART
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content__cart">
+                        <div class="content__cart-list">
+                            <div class="content__cart-option">
+                                Options
+                                <div class="content__cart-options">
+                                    <div class="content__cart-coupon">
+                                        Coupons
+                                    </div>
+                                    <a class="content__cart-apply" href="#">Apply</a>
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="content__cart-price-detail">
+                                Price Details
+                                <div class="content__cart-price-details">
+                                    <div class="content__cart-total">
+                                        Total MRP
+                                    </div>
+                                    <div class="content__cart-total-mrp">
+                                        $598
+                                    </div>
+                                </div>
+                                <div class="content__cart-price-details">
+                                    <div class="content__cart-total">
+                                        Bag Discount
+                                    </div>
+                                    <div class="content__cart-total-bag">
+                                        -$25
+                                    </div>
+                                </div>
+                                <div class="content__cart-price-details">
+                                    <div class="content__cart-total">
+                                        Estimated Tax
+                                    </div>
+                                    <div class="content__cart-total-estimated">
+                                        $1.3
+                                    </div>
+                                </div>
+                                <div class="content__cart-price-details">
+                                    <div class="content__cart-total">
+                                        EMI Eligibility
+                                    </div>
+                                    <a class="content__cart-total-emi" href="#">Details </a>
+                                </div>
+                                <div class="content__cart-price-details">
+                                    <div class="content__cart-total">
+                                        Delivery Charges
+                                    </div>
+                                    <div class="content__cart-total-delivery">
+                                        Free
+                                    </div>
+                                </div>
+                                <hr>
+                                <div class="content__cart-price-details">
+                                    <div class="content__cart-totals">
+                                        Totle
+                                    </div>
+                                    <div class="content__cart-total-totals">
+                                        $574.3
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content__cart-order">
+                                PLEASE ORDER
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+
+</html>
